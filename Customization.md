@@ -2,7 +2,14 @@ This page contains some tips on customizing Luna Paint.
 
 ## Default image size
 
-The image size when creating a new image can be defined in the `luna.defaultImageSize` settings. You may want to set this to the size of your monitor setup for example to quickly paste in screenshots.
+The image size when creating a new image can be defined in the `luna.defaultImageSize` settings.
+
+```json
+"luna.defaultImageSize": {
+  "width": 1920,
+  "height": 1080
+}
+```
 
 ## Auto Save
 
@@ -36,6 +43,10 @@ Now that Image Preview is the default, to open Luna Paint you need to run the `V
 ## Free up memory of backgrounded tabs
 
 Disabling `luna.retainContextWhenHidden` will dispose of editor contexts, slowing down tab restoring while freeing up memory. This is enabled by default because files where hot exit are disabled will lose changes when switching tabs. The recommendation for now is to set this to false if you work exclusively in small images.
+
+```json
+"luna.retainContextWhenHidden": false
+```
 
 ## Avoiding conflicts in keybindings
 
